@@ -261,7 +261,9 @@ def refresh_token():
     note("Instagram token refreshed (valid for another 60 days)")
 
 def main():
-    if not TOKEN: sys.exit("IG_ACCESS_TOKEN is not set. See SETUP.md.")
+    if not TOKEN:
+        print("Waiting for setup: IG_ACCESS_TOKEN is not set yet. See SETUP.md.")
+        return
     errors = []
     user = me()
     log(f"Running as @{user.get('username')} ({user.get('followers_count')} followers){' [DRY RUN]' if DRY else ''}")
