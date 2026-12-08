@@ -1,0 +1,64 @@
+name: Instagram bot
+
+on:
+  schedule:
+    - cron: "17 * * * *"      # every hour, at 17 minutes past
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Test run: read everything but post nothing"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: instagram-bot
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install
+        run: pip install requests==2.32.3
+
+      - name: Run bot
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GH_PAT: ${{ secrets.GH_PAT }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          SMTP_FROM: ${{ secrets.SMTP_FROM }}
+          REPORT_EMAIL: ${{ vars.REPORT_EMAIL }}
+          POST_HOUR_UK: ${{ vars.POST_HOUR_UK }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
+        run: python bot.py
+
+      - name: Draw images for new posts
+        if: always() && hashFiles('.needs-render') != ''
+        run: |
+          npm install --no-save playwright@1.49.1
+          npx playwright install --with-deps chromium
+          SKIP_EXISTING=1 node render.js content/posts.json content/images
+          rm -f .needs-render .render.html
+
+      - name: Save progress
+        if: always()
+        run: |
+          git config user.name "plot-to-keys-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add state.json content || true
+          git diff --cached --quiet || git commit -m "Bot update $(date -u +%F' '%H:%M)"
+          git push || (git pull --rebase && git push)

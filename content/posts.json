@@ -1,0 +1,301 @@
+[
+  {
+    "id": "01-stages",
+    "theme": "cream",
+    "headline": "Plot to keys in 7 stages",
+    "tag": "Your roadmap",
+    "layout": "list",
+    "items": [
+      "Find the plot",
+      "Fund it",
+      "Design",
+      "Planning",
+      "Pre-start",
+      "Build",
+      "Complete & move in"
+    ],
+    "scene": false,
+    "hsize": 96,
+    "cta": "46 steps, all in one app",
+    "caption": "Self-building feels huge until you break it down. 🏡\n\nEvery UK self-build goes through the same big stages, from finding land to getting the keys. Plot to Keys turns them into a 46-step checklist, so you always know what's done and what's next.\n\nWhich stage are you at? Tell us below 👇\n\n📲 Plot to Keys is free on the App Store. Link in bio.\n\n#selfbuild #ukselfbuild #selfbuilduk #housebuild #customhome #newbuild #buildingmyhome #dreamhome #homebuilding #plottokeys"
+  },
+  {
+    "id": "02-warrant",
+    "theme": "cream",
+    "headline": "Planning permission isn't the _only_ green light you need",
+    "tag": "Building in Scotland",
+    "text": "In Scotland you also need a **building warrant** from the council before work starts. Get both lined up early so your trades aren't left waiting.",
+    "caption": "Building your own home in Scotland? 🏴󠁧󠁢󠁳󠁣󠁴󠁿\n\nPlanning permission says you can build. A building warrant covers how you'll build it safely, and you need it before work starts on site.\n\nPlot to Keys shows the rules for England, Wales, Scotland and Northern Ireland, so you know what applies to your plot.\n\n📲 Plot to Keys is free on the App Store. Link in bio.\n\n#selfbuild #ukselfbuild #selfbuilduk #housebuild #customhome #newbuild #buildingmyhome #dreamhome #homebuilding #plottokeys"
+  },
+  {
+    "id": "03-vat",
+    "theme": "blue",
+    "headline": "Building a new home? You could reclaim the _VAT_ on materials",
+    "tag": "Money tip",
+    "text": "HMRC's DIY housebuilders' scheme has a deadline: claim within **3 months** of completion. Keep every receipt from day one.",
+    "layout": "big",
+    "big": "3 months",
+    "scene": false,
+    "caption": "💷 One of the biggest money-savers in a UK self-build, and one of the easiest to miss.\n\nIf you're building a new home for yourself, HMRC's DIY housebuilders' scheme can let you reclaim VAT on many building materials. You have 3 months after completion to claim, and you'll need the receipts.\n\nPlot to Keys has a VAT receipt tracker so nothing gets lost. Always check HMRC's latest guidance for your project.\n\n📲 Plot to Keys is free on the App Store. Link in bio.\n\n#selfbuild #ukselfbuild #selfbuilduk #housebuild #customhome #newbuild #buildingmyhome #dreamhome #homebuilding #plottokeys"
+  },
+  {
+    "id": "04-register",
+    "theme": "cream",
+    "headline": "Get on your council's _self-build register_",
+    "tag": "England",
+    "text": "It's free, it shows your council there's demand for plots, and some councils share plot leads with people on the list.",
+    "caption": "Did you know councils in England have to keep a register of people who want to build their own home? 📝\n\nSigning up is free and tells your council there's demand for plots in your area. Some councils also share plot opportunities with people on the register.\n\nSearch \"self-build register\" plus your council's name to find it.\n\n📲 Plot to Keys is free on the App Store. Link in bio.\n\n#selfbuild #ukselfbuild #selfbuilduk #housebuild #customhome #newbuild #buildingmyhome #dreamhome #homebuilding #plottokeys"
+  },
+  {
+    "id": "05-plotcheck",
+    "theme": "cream",
+    "headline": "5 checks before you buy a plot",
+    "tag": "Finding land",
+    "layout": "list",
+    "items": [
+      "Planning history",
+      "Road access",
+      "Title & covenants",
+      "Services nearby",
+      "Ground & flood risk"
+    ],
+    "scene": false,
+    "hsize": 88,
+    "caption": "Found a plot you love? Do these first. 🔍\n\n1️⃣ Planning history on the council portal\n2️⃣ Access rights and visibility splays to the road\n3️⃣ Title: covenants, easements, ransom strips\n4️⃣ Services: water, power, drainage nearby?\n5️⃣ Ground conditions and flood risk\n\nPlot to Keys has the full checklist for the Find the plot stage.\n\n📲 Plot to Keys is free on the App Store. Link in bio.\n\n#selfbuild #ukselfbuild #selfbuilduk #housebuild #customhome #newbuild #buildingmyhome #dreamhome #homebuilding #plottokeys"
+  },
+  {
+    "id": "06-wales",
+    "theme": "cream",
+    "headline": "Building in Wales? Plan for _sprinklers_",
+    "tag": "Building in Wales",
+    "text": "Welsh Building Regulations require **sprinkler systems in new homes**. Design them in early so they don't become a late extra cost.",
+    "caption": "Self-building in Wales? 🏴󠁧󠁢󠁷󠁬󠁳󠁿\n\nWelsh Building Regulations require sprinkler systems in new homes, which isn't the case in England. It's worth getting it into your design and budget from the start.\n\nPlot to Keys covers the differences between all four UK nations.\n\n📲 Plot to Keys is free on the App Store. Link in bio.\n\n#selfbuild #ukselfbuild #selfbuilduk #housebuild #customhome #newbuild #buildingmyhome #dreamhome #homebuilding #plottokeys"
+  },
+  {
+    "id": "07-contingency",
+    "theme": "blue",
+    "headline": "Add a _contingency_ to your budget",
+    "tag": "Money tip",
+    "text": "Many self-builders set aside **10–15%** of the build cost for the surprises that every build throws up.",
+    "layout": "big",
+    "big": "10–15%",
+    "scene": false,
+    "caption": "Nobody plans for the surprises, but every build has them. 🧱\n\nGround conditions, price rises, design changes… a contingency fund means one surprise doesn't stall the whole build. Many self-builders set aside 10–15% of the build cost.\n\nPlot to Keys' cost planner tracks budget against actual spend for every stage.\n\n📲 Plot to Keys is free on the App Store. Link in bio.\n\n#selfbuild #ukselfbuild #selfbuilduk #housebuild #customhome #newbuild #buildingmyhome #dreamhome #homebuilding #plottokeys"
+  },
+  {
+    "id": "08-mortgage",
+    "theme": "cream",
+    "headline": "Self-build mortgages pay out in _stages_",
+    "tag": "Funding",
+    "text": "Money is released as each stage is done, so **cash flow** matters. Know when each payment lands before you book your trades.",
+    "caption": "How does a self-build mortgage actually work? 🏦\n\nUnlike a normal mortgage, the money is released in stages as the build progresses, often after each stage is checked. Some lenders pay at the end of a stage, others in advance, and that changes how much cash you need up front.\n\nPlot to Keys' drawdown calculator shows what each stage costs you.\n\n📲 Plot to Keys is free on the App Store. Link in bio.\n\n#selfbuild #ukselfbuild #selfbuilduk #housebuild #customhome #newbuild #buildingmyhome #dreamhome #homebuilding #plottokeys"
+  },
+  {
+    "id": "09-ni",
+    "theme": "cream",
+    "headline": "Northern Ireland: your _council_ decides",
+    "tag": "Northern Ireland",
+    "text": "Most planning decisions are made by NI's **11 councils**. Check your council's local development plan before you design.",
+    "caption": "Building in Northern Ireland? 🏠\n\nSince 2015, most planning decisions in Northern Ireland are made by the 11 local councils. Find your council early and look at its local development plan before you design.\n\nPlot to Keys' postcode search finds the council that covers your plot.\n\n📲 Plot to Keys is free on the App Store. Link in bio.\n\n#selfbuild #ukselfbuild #selfbuilduk #housebuild #customhome #newbuild #buildingmyhome #dreamhome #homebuilding #plottokeys"
+  },
+  {
+    "id": "10-cil",
+    "theme": "cream",
+    "headline": "Claim your CIL exemption _before_ you start",
+    "tag": "England & Wales",
+    "text": "Self-builders can usually be exempt from the **Community Infrastructure Levy**, but you must claim it before work starts on site.",
+    "caption": "⚠️ An easy one to get wrong in England and Wales.\n\nIf your council charges the Community Infrastructure Levy (CIL), self-builders can usually apply for an exemption. But it has to be claimed and approved before work starts on site, or you could lose it.\n\nPlot to Keys flags this in your Planning checklist.\n\n📲 Plot to Keys is free on the App Store. Link in bio.\n\n#selfbuild #ukselfbuild #selfbuilduk #housebuild #customhome #newbuild #buildingmyhome #dreamhome #homebuilding #plottokeys"
+  },
+  {
+    "id": "11-forum",
+    "theme": "blue",
+    "headline": "Talk to people who've _done it_",
+    "tag": "Community",
+    "text": "Share your build, ask questions and recommend trades you trust in the **Plot to Keys forum**, split by nation.",
+    "caption": "Every self-builder has questions nobody around them can answer. 💬\n\nThe Plot to Keys forum is for self-builders across England, Wales, Scotland and Northern Ireland: share your build, ask questions, and recommend trades you trust.\n\nWhat's the one thing you wish you'd known before you started?\n\n📲 Plot to Keys is free on the App Store. Link in bio.\n\n#selfbuild #ukselfbuild #selfbuilduk #housebuild #customhome #newbuild #buildingmyhome #dreamhome #homebuilding #plottokeys"
+  },
+  {
+    "id": "12-insurance",
+    "theme": "cream",
+    "headline": "Get site insurance from _day one_",
+    "tag": "Pre-start",
+    "text": "Theft, storms, accidents: **site insurance and public liability** protect you, and lenders often insist on it.",
+    "caption": "Your plot is a building site from the moment work starts. 🦺\n\nSite insurance (including public liability) protects you if something goes wrong: theft, storm damage, or someone getting hurt. Many lenders insist on it too.\n\nIt's on the Pre-start checklist in Plot to Keys.\n\n📲 Plot to Keys is free on the App Store. Link in bio.\n\n#selfbuild #ukselfbuild #selfbuilduk #housebuild #customhome #newbuild #buildingmyhome #dreamhome #homebuilding #plottokeys"
+  },
+  {
+    "id": "13-utilities",
+    "theme": "cream",
+    "headline": "Order your service connections _now_",
+    "tag": "Pre-start",
+    "text": "Water, power and drainage connections can take **months**. Apply early so your build isn't waiting on a meter.",
+    "caption": "The tip self-builders wish they'd heard sooner. 🔌\n\nWater, electricity and drainage connections can take months to arrange. Apply early, before you need them, so your build isn't sitting idle waiting for a meter.\n\nPlot to Keys puts this on your Pre-start checklist.\n\n📲 Plot to Keys is free on the App Store. Link in bio.\n\n#selfbuild #ukselfbuild #selfbuilduk #housebuild #customhome #newbuild #buildingmyhome #dreamhome #homebuilding #plottokeys"
+  },
+  {
+    "id": "14-quotes",
+    "theme": "cream",
+    "headline": "Get three _like-for-like_ quotes",
+    "tag": "Hiring trades",
+    "text": "Same drawings, same spec, same inclusions. Then you're **comparing prices**, not guesses.",
+    "caption": "Comparing quotes? Make sure they're for the same job. 📋\n\nAsk each contractor to price from the same drawings and specification, and check what's included and excluded. The cheapest quote isn't always the cheapest build.\n\nKeep your quotes and contacts together in Plot to Keys.\n\n📲 Plot to Keys is free on the App Store. Link in bio.\n\n#selfbuild #ukselfbuild #selfbuilduk #housebuild #customhome #newbuild #buildingmyhome #dreamhome #homebuilding #plottokeys"
+  },
+  {
+    "id": "15-england",
+    "theme": "blue",
+    "headline": "How long does planning take in _England_?",
+    "tag": "England",
+    "text": "Councils aim to decide most **single-home** applications within 8 weeks. A pre-app chat can help avoid delays.",
+    "layout": "big",
+    "big": "8 weeks",
+    "scene": false,
+    "caption": "Waiting on a planning decision? ⏳\n\nFor a single new home, councils in England aim to decide most applications within 8 weeks, though more complex or larger schemes can take longer. A pre-application chat with the council can help avoid delays.\n\nPlot to Keys explains the planning steps for your nation.\n\n📲 Plot to Keys is free on the App Store. Link in bio.\n\n#selfbuild #ukselfbuild #selfbuilduk #housebuild #customhome #newbuild #buildingmyhome #dreamhome #homebuilding #plottokeys"
+  },
+  {
+    "id": "16-roof",
+    "theme": "cream",
+    "headline": "Which _roof_ suits your build?",
+    "tag": "Design ideas",
+    "layout": "list",
+    "items": [
+      "Gable: simple, good value",
+      "Hipped: softer outline",
+      "Mono-pitch: modern, great for solar",
+      "Flat: contemporary, needs good detailing"
+    ],
+    "scene": false,
+    "caption": "Gable, hipped, mono-pitch or flat? 🏠\n\nYour roof shape affects your budget, the space inside, and how your home sits in the street, so your planners will care too. Look at what's nearby before you fall in love with a design.\n\nPlot to Keys has design ideas for roofs, exteriors and interiors to help brief your architect.\n\n📲 Plot to Keys is free on the App Store. Link in bio.\n\n#selfbuild #ukselfbuild #selfbuilduk #housebuild #customhome #newbuild #buildingmyhome #dreamhome #homebuilding #plottokeys"
+  },
+  {
+    "id": "17-warranty",
+    "theme": "cream",
+    "headline": "Lenders usually want a _structural warranty_",
+    "tag": "Pre-start",
+    "text": "A **structural warranty** (or architect's certificate) usually needs inspections during the build, so arrange it before you start.",
+    "caption": "Thinking about selling or remortgaging one day? 🔐\n\nMost lenders want a new home to have a structural warranty or a professional consultant's certificate. Set this up before you start, because the warranty provider inspects as you build.\n\nIt's on the Plot to Keys Pre-start checklist.\n\n📲 Plot to Keys is free on the App Store. Link in bio.\n\n#selfbuild #ukselfbuild #selfbuilduk #housebuild #customhome #newbuild #buildingmyhome #dreamhome #homebuilding #plottokeys"
+  },
+  {
+    "id": "18-costplanner",
+    "theme": "blue",
+    "headline": "Know _exactly_ where your money's going",
+    "tag": "Pro feature",
+    "text": "Budget against actual for every stage, with **overspend alerts** before small problems get big.",
+    "cta": "Try Pro free for 7 days",
+    "caption": "Budget vs actual, stage by stage. 📊\n\nPlot to Keys Pro's cost planner tracks every stage of your build, logs invoices as they arrive, and alerts you when a stage goes over budget, before it becomes a problem.\n\nTry Pro free for 7 days.\n\n📲 Plot to Keys is free on the App Store. Link in bio.\n\n#selfbuild #ukselfbuild #selfbuilduk #housebuild #customhome #newbuild #buildingmyhome #dreamhome #homebuilding #plottokeys"
+  },
+  {
+    "id": "19-council",
+    "theme": "cream",
+    "headline": "Which council covers _your plot_?",
+    "tag": "App feature",
+    "text": "Type your postcode and Plot to Keys finds **your council** and shows the right nation's planning rules.",
+    "caption": "Not sure which council you deal with? 📍\n\nType your postcode into Plot to Keys and it finds the council that covers your plot and switches to the right nation's planning rules.\n\nOne less thing to work out.\n\n📲 Plot to Keys is free on the App Store. Link in bio.\n\n#selfbuild #ukselfbuild #selfbuilduk #housebuild #customhome #newbuild #buildingmyhome #dreamhome #homebuilding #plottokeys"
+  },
+  {
+    "id": "20-scotland",
+    "theme": "blue",
+    "headline": "Scotland: planning decisions in _2 months_",
+    "tag": "Building in Scotland",
+    "text": "The target for **local developments** like a single home. Then apply for your building warrant.",
+    "layout": "big",
+    "big": "2 months",
+    "scene": false,
+    "caption": "Building in Scotland? 🏴󠁧󠁢󠁳󠁣󠁴󠁿\n\nFor local developments like a single home, Scottish councils aim to make a decision within 2 months. Remember you'll also need a building warrant before work starts.\n\nPlot to Keys covers both steps.\n\n📲 Plot to Keys is free on the App Store. Link in bio.\n\n#selfbuild #ukselfbuild #selfbuilduk #housebuild #customhome #newbuild #buildingmyhome #dreamhome #homebuilding #plottokeys"
+  },
+  {
+    "id": "21-cdm",
+    "theme": "cream",
+    "headline": "Using _more than one_ contractor?",
+    "tag": "Pre-start",
+    "text": "If more than one contractor is on site, appoint a **principal designer** and **principal contractor** under CDM.",
+    "caption": "Managing your own build? 👷\n\nUnder the CDM Regulations, if more than one contractor will work on your project, a principal designer and principal contractor should be appointed to plan and manage health and safety. On domestic projects these duties usually pass to your designer and contractor.\n\nPlot to Keys reminds you at the Pre-start stage.\n\n📲 Plot to Keys is free on the App Store. Link in bio.\n\n#selfbuild #ukselfbuild #selfbuilduk #housebuild #customhome #newbuild #buildingmyhome #dreamhome #homebuilding #plottokeys"
+  },
+  {
+    "id": "22-completion",
+    "theme": "cream",
+    "headline": "Your _completion certificate_ matters",
+    "tag": "Completion",
+    "text": "You'll usually need it for your **lender, warranty and VAT reclaim**. Don't move in without knowing where it stands.",
+    "caption": "The last piece of paper is one of the most important. 📄\n\nA completion certificate from building control (or acceptance of completion in Scotland) shows your home was built to the regulations. You'll typically need it for your lender, your warranty and your VAT reclaim.\n\nIt's on the Complete stage in Plot to Keys.\n\n📲 Plot to Keys is free on the App Store. Link in bio.\n\n#selfbuild #ukselfbuild #selfbuilduk #housebuild #customhome #newbuild #buildingmyhome #dreamhome #homebuilding #plottokeys"
+  },
+  {
+    "id": "23-diary",
+    "theme": "cream",
+    "headline": "Keep a _photo diary_ of your build",
+    "tag": "Build tip",
+    "text": "Photograph drains, insulation and cables **before they're covered**. It helps with inspections, warranties and repairs.",
+    "caption": "Future you will thank you. 📸\n\nPhotos of foundations, drains, insulation and cables before they're covered up are invaluable for inspections, warranty questions and future repairs.\n\nPlot to Keys has a photo diary in the Build section.\n\n📲 Plot to Keys is free on the App Store. Link in bio.\n\n#selfbuild #ukselfbuild #selfbuilduk #housebuild #customhome #newbuild #buildingmyhome #dreamhome #homebuilding #plottokeys"
+  },
+  {
+    "id": "24-poll",
+    "theme": "blue",
+    "headline": "Which stage are _you_ at?",
+    "tag": "Your build",
+    "layout": "list",
+    "items": [
+      "Looking for a plot",
+      "Sorting the money",
+      "Designing",
+      "Waiting on planning",
+      "On site",
+      "Moved in!"
+    ],
+    "scene": false,
+    "caption": "Tell us in the comments! 👇\n\n🌱 Still looking for a plot\n💷 Sorting the money\n✏️ Designing\n📋 Waiting on planning\n🏗️ On site\n🔑 Moved in!\n\nWherever you are, Plot to Keys has the next steps.\n\n📲 Plot to Keys is free on the App Store. Link in bio.\n\n#selfbuild #ukselfbuild #selfbuilduk #housebuild #customhome #newbuild #buildingmyhome #dreamhome #homebuilding #plottokeys"
+  },
+  {
+    "id": "25-drawdown",
+    "theme": "cream",
+    "headline": "See the _interest_ before you borrow",
+    "tag": "Pro feature",
+    "text": "Compare self-build mortgages and see **what each stage costs** in interest before you commit.",
+    "cta": "Try Pro free for 7 days",
+    "caption": "How much will your self-build mortgage cost each stage? 🧮\n\nPlot to Keys Pro's lenders and drawdown calculator compares self-build mortgages and shows what each stage costs in interest, so you can plan your cash flow.\n\nTry Pro free for 7 days.\n\n📲 Plot to Keys is free on the App Store. Link in bio.\n\n#selfbuild #ukselfbuild #selfbuilduk #housebuild #customhome #newbuild #buildingmyhome #dreamhome #homebuilding #plottokeys"
+  },
+  {
+    "id": "26-materials",
+    "theme": "cream",
+    "headline": "How many _blocks_ do you need?",
+    "tag": "App feature",
+    "text": "Enter your wall area, openings and waste allowance. Plot to Keys **estimates the quantities**.",
+    "caption": "Quick estimate before you order. 🧱\n\nPlot to Keys' materials calculator works out quantities from your wall area, including openings and a waste allowance, so you can sense-check your merchant's quote.\n\nFind it in the Build section.\n\n📲 Plot to Keys is free on the App Store. Link in bio.\n\n#selfbuild #ukselfbuild #selfbuilduk #housebuild #customhome #newbuild #buildingmyhome #dreamhome #homebuilding #plottokeys"
+  },
+  {
+    "id": "27-recommend",
+    "theme": "blue",
+    "headline": "Know a _great_ tradesperson?",
+    "tag": "Community",
+    "text": "Share the trades you trust in the forum, and help other self-builders **find someone reliable** near them.",
+    "caption": "Good trades are gold dust. ✨\n\nRecommend the builders, groundworkers, roofers and electricians you trust in the Plot to Keys forum, and help another self-builder find someone reliable near them.\n\nAlways check insurance, references and accreditations before you hire.\n\n📲 Plot to Keys is free on the App Store. Link in bio.\n\n#selfbuild #ukselfbuild #selfbuilduk #housebuild #customhome #newbuild #buildingmyhome #dreamhome #homebuilding #plottokeys"
+  },
+  {
+    "id": "28-inspections",
+    "theme": "cream",
+    "headline": "Building control will _inspect_ as you go",
+    "tag": "Build tip",
+    "text": "Foundations, drains and more get checked **at key stages**. Give notice in time so nothing has to be dug back up.",
+    "caption": "Don't cover it up before it's been checked! 🔦\n\nBuilding control inspects key stages of your build, like foundations and drainage. Know when to give notice so you don't have to dig anything back up.\n\nPlot to Keys flags the inspections at each build stage.\n\n📲 Plot to Keys is free on the App Store. Link in bio.\n\n#selfbuild #ukselfbuild #selfbuilduk #housebuild #customhome #newbuild #buildingmyhome #dreamhome #homebuilding #plottokeys"
+  },
+  {
+    "id": "29-contacts",
+    "theme": "cream",
+    "headline": "All your _trades_ in one place",
+    "tag": "App feature",
+    "text": "Contacts, quotes and bookings for every **contractor and supplier**, in one list.",
+    "caption": "Builder, electrician, plumber, merchant, architect… 📇\n\nKeep every contractor and supplier, their quotes and bookings in one list in Plot to Keys. Free includes 5 of each, Pro is unlimited.\n\n📲 Plot to Keys is free on the App Store. Link in bio.\n\n#selfbuild #ukselfbuild #selfbuilduk #housebuild #customhome #newbuild #buildingmyhome #dreamhome #homebuilding #plottokeys"
+  },
+  {
+    "id": "30-free",
+    "theme": "blue",
+    "headline": "Your whole build, in your _pocket_",
+    "tag": "Plot to Keys",
+    "layout": "list",
+    "items": [
+      "46-step roadmap",
+      "Planning for all 4 nations",
+      "Build stages & inspections",
+      "Costs, VAT & mortgages",
+      "Self-builder forum"
+    ],
+    "scene": false,
+    "caption": "From finding a plot to getting the keys. 🔑\n\nPlot to Keys is the UK self-build planner: the roadmap, planning rules for all four nations, build stages, money tools and a community of self-builders.\n\nDownload it free. Pro has a 7-day free trial.\n\n📲 Plot to Keys is free on the App Store. Link in bio.\n\n#selfbuild #ukselfbuild #selfbuilduk #housebuild #customhome #newbuild #buildingmyhome #dreamhome #homebuilding #plottokeys"
+  }
+]
